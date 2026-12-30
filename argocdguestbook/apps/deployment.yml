@@ -3,8 +3,8 @@ kind: Deployment
 metadata:
   name: guestbook-ui
 spec:
-  replicas: 20
-  revisionHistoryLimit: 3
+  replicas: 12
+  revisionHistoryLimit: 15
   selector:
     matchLabels:
       app: guestbook-ui
